@@ -1,0 +1,9 @@
+Package: com.zpvlc.itd
+Name: идт
+Version: 0.1.0
+Architecture: iphoneos-arm
+Description: Нативный клиент итд.com в стиле iOS 12
+Maintainer: zpvlc
+Author: zpvlc
+Section: Social
+Depends: firmware (>= 12.0)
